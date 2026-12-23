@@ -10,9 +10,9 @@ redirect_from:
 Welcome!
 ---
 
-I am a PhD student in Political Science at Brown University studying international relations and comparative politics. Broadly, my research interests lie at the intersection of conflict, environmental governance, and international political economy. I am particularly interested in the illicit trade of natural resources from conflict-affected states. 
+I am a PhD student in Political Science at Brown University studying international relations and comparative politics. I study the political economy of conflict, focusing on how sanctions and global resource demand shape illicit markets and their governance. My regional focus is Southeast Asia. 
 
-Before my graduate studies at Brown, I spent six years in Southeast Asia where I collaborated with local researchers and NGOs to better understand and mitigate land conflicts and deforestation. I have advanced proficiency in Khmer and am currently studying Mandarin.
+Before my graduate studies, I spent six years in Cambodia and Myanmar, working with local researchers and NGOs to understand and mitigate land conflicts and deforestation. I have advanced proficiency in Khmer and am currently studying Mandarin.
 
 Education
 * Current PhD student, Department of Political Science, Brown University
